@@ -1,3 +1,4 @@
+//test
 #include <bits/stdc++.h>
 using namespace std;
 void solve(int row,int &n,vector<int>&arr, vector<vector<int>> &ans,
@@ -647,5 +648,6 @@ int main() {
     cout << encoded << '\n';
     return 0;
 }
+
 
 
